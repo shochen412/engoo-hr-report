@@ -1,0 +1,8 @@
+# 報表輸出（含個資，不進版控）
+*.html
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
